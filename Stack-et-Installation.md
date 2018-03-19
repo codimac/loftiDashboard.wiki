@@ -15,4 +15,18 @@ Pour le suivi des branches git, vous pouvez utilisez [GitKraken](https://www.git
 * Lancer le projet (developement) : **`yarn start`**
 * Build le projet (production) **`yarn build`**
 
+# **STACK**
+
+## Webpack
+Le projet utilise Webpack comme module bundler. Il est déjà configuré et utilises plusieurs loaders de bases.  
+Il y a également un linter (**eslint**) pour les fichier **js** et **jsx** (on utilisera presque que des extensions en jsx)  
+On dispose du hot reload, c'est-à-dire qu'on peut modifier le css et autres composants sans que la page se recharge. Le state reste le même.  
+On rajoutera au fur et à mesure des alias pour éviter les chemins du style `../../../../components/App`
+
+# React 
+On utilise React donc on va utiliser du JSX. Ne pas hésiter à lire la doc.
+
+# Redux 
+Pour le management du state, on va utiliser **Redux** qui s'allie bien avec React. Il faut bien lire la doc et notamment comprendre les fonctions **connect()**, **mapStateToProps()** et **mapDispatchToProps()**  
+Lire la doc à fond 
 
