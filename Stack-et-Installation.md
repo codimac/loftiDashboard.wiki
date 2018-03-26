@@ -7,7 +7,7 @@ Pour le suivi des branches git, vous pouvez utilisez [GitKraken](https://www.git
 # Prérequis
 * Si pas encore fait, installer **[NodeJS](https://nodejs.org/en/) (> v 8.10.0)**  
 * idem pour **NPM (> v 5.0.2)**  
-* Pour le projet on utilisera **[Yarn](https://yarnpkg.com/lang/en/) (> v 1.3.2)** qui est plus performant et plus simple dans les commandes. L'installer.  
+* Pour le projet on utilisera **[Yarn](https://yarnpkg.com/lang/en/) (> v 1.5.1)** qui est plus performant et plus simple dans les commandes. L'installer.  
 
 # Commandes utiles Yarn
 * Avant de lancer le projet, il faut faire `yarn` qui correspond à `npm install`.  
