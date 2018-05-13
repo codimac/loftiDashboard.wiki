@@ -13,11 +13,13 @@ Il faut nous retourner un json de ce type : (c'est un tableau)
         assignments: [
           {
             id: 1,
-            description: 'DM de maths',
+            name: 'DM de maths',
+            description: 'Des probas',
             coefficient: 1
           },
           {
             id: 3,
+            name: 'Partiel final',
             description: 'Partiel final',
             coefficient: 3
           }
@@ -29,6 +31,7 @@ Il faut nous retourner un json de ce type : (c'est un tableau)
         assignments: [
           {
             id: 2,
+            name: 'Vitesse du son',
             description: 'DM de M. Calvet',
             coefficient: 2
           }
@@ -46,6 +49,7 @@ Il faut nous retourner un json de ce type : (c'est un tableau)
         assignments: [
           {
             id: 8,
+            name: 'Devoir partiel',
             description: 'TOEIC',
             coefficient: 2
           }
@@ -54,5 +58,4 @@ Il faut nous retourner un json de ce type : (c'est un tableau)
     ]
   }
 ]
-
 ```
