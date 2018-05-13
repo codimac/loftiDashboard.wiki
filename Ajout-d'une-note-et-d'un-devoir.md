@@ -6,8 +6,8 @@ Pour l'ajout d'un devoir puis de notes, voici comment ça se passe. Je vous renv
     promotionYear: number // Année de la promo,
     semesterId: number //Id du semestre
     ueId: number //Id de l'ue
-    courseId: number // Id de la matière
-    subject: {
+    subjectId: number // Id de la matière
+    assignment: {
         name: string // Nom du devoir
         description: string // Description du devoir,
         coefficient: number // Coefficient du devoir
