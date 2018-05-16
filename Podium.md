@@ -1,6 +1,6 @@
 # How to
 ## Importer
-```import Podium from '@modules/Shared/components/Podium/Podium.components';```
+```import Podium from '@Shared/components/Podium/Podium.components';```
 ## Utilisation
 `<Podium podium={podium} accessor='absences' />`
 
